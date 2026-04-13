@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/test-react-app/static/css/main.a23b65fb.css",
+    "main.js": "/test-react-app/static/js/main.e27b2979.js",
+    "static/media/Namir logo_2.png": "/test-react-app/static/media/Namir logo_2.0de6789e28e690976526.png",
+    "static/media/Namir logo-12.png": "/test-react-app/static/media/Namir logo-12.abfb2c650d54ea8f62aa.png",
+    "static/media/Namir logo-11.png": "/test-react-app/static/media/Namir logo-11.7f12a00c5180f75dd187.png",
+    "index.html": "/test-react-app/index.html",
+    "main.a23b65fb.css.map": "/test-react-app/static/css/main.a23b65fb.css.map",
+    "main.e27b2979.js.map": "/test-react-app/static/js/main.e27b2979.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a23b65fb.css",
+    "static/js/main.e27b2979.js"
+  ]
+}
